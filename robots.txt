@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://darkospasenov.github.io/relief2/sitemap.xml
